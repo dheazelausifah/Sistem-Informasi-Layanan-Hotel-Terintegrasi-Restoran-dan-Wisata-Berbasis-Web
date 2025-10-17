@@ -1,0 +1,431 @@
+###
+POST http://localhost:5000/addPetugas
+Content-Type: application/json
+
+{
+
+  "idPetugas": "PT011",
+  "idHakAkses": "HA06",
+  "namaPetugas": "dirin",
+  "nomorTelepon": "081234567892",
+  "email": "dirin@gmail.com",
+  "password": "d1234",
+  "jenisPetugas": "hotel",
+  "statusPetugas": "aktif"
+}
+
+###
+POST http://localhost:5000/addPetugas
+Content-Type: application/json
+
+{
+  "idPetugas": "PTG02",
+  "idHakAkses": "HA05",
+  "namaPetugas": "cimi",
+  "nomorTelepon": "081234567895",
+  "email": "cimi@gmail.com",
+  "password": "cimi123",
+  "jenisPetugas": "wisata",
+  "statusPetugas":"aktif"
+}
+
+###
+PUT http://localhost:5000/update/PT01
+Content-Type: application/json
+
+{
+  "idHakAkses": "HA03",
+  "namaPetugas": "LALA",
+  "nomorTelepon": "083826477777",
+  "email": "lala@gmail.com",
+  "password": "securepassword123"
+
+}
+
+###
+GET http://localhost:5000/laporan/resto
+
+###
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+  "email": "annis@example.com",
+  "password": "securepassword123"
+}
+
+###
+DELETE http://localhost:5000/delete/PT01
+
+
+###
+DELETE http://localhost:5000/logout
+
+### wisata
+POST http://localhost:5000/addWisata
+Content-Type: application/json
+
+{
+  "idWisata": "W001",
+  "namaWisata": "Becak Air",
+  "jenisWisata": "Reguler",
+  "deskripsiWisata": "Becak Air Seruuu.",
+  "hargaWisata": 20000,
+  "fotoWisata": "https://example.com/pantai.jpg",
+  "statusKetersediaan": "Tersedia",
+  "jumlahKetersediaan":50
+}
+
+###
+PUT http://localhost:5000/updateWisata/W001
+Content-Type: application/json
+
+{
+  "namaWisata": "Pantai Indah Update",
+  "jenisWisata": "Pantai",
+  "deskripsiWisata": "Pantai dengan pasir putih dan ombak yang lebih tenang.",
+  "hargaWisata": 60000,
+  "fotoWisata": "https://example.com/pantai-update.jpg",
+  "statusKetersediaan": "Tersedia",
+  "jumlahKetersediaan":80
+}
+
+###
+GET http://localhost:5000/allwisata
+
+// resto
+###
+POST http://localhost:5000/addMeja
+Content-Type: application/json
+
+{
+  "nomorMeja": 12,
+  "statusMeja":"Tersedia",
+  "idMeja": "MJ002"
+}
+###
+PUT http://localhost:5000/updateMenu/MN002
+Content-Type: application/json
+
+{
+  {
+    "idMenu": "MN002",
+    "namaMenu": "Nasi Ayam",
+    "kategoriMenu": "Reguler",
+    "jenisMenu": "Makanan",
+    "hargaMenu": "10000.00",
+    "deskripsiMenu": "ayamm mbrebet",
+    "statusKetersediaan": "tersedia",
+    "fotoMenu": "/uploads/1740497511373.png",
+    "createdAt": "2025-02-25T15:31:51.000Z",
+    "updatedAt": "2025-02-25T15:42:42.000Z"
+  }
+}
+
+###
+POST http://localhost:5000/addMenu
+Content-Type: application/json
+
+{
+  "idMenu": "MN001",
+  "namaMenu": "Nasi Goreng Spesial",
+  "kategoriMenu": "Makanan",
+  "jenisMenu": "Makanan Utama",
+  "hargaMenu": 25000.00,
+  "deskripsiMenu": "Nasi goreng dengan tambahan telur, ayam, dan udang.",
+  "statusKetersediaan": "tersedia",
+  "fotoMenu":"https://example.com/nasi-goreng.jpg"
+}
+
+###
+POST http://localhost:5000/addPelanggan
+Content-Type: application/json
+
+{
+  "idPelanggan": "PLG001",
+  "idHakAkses": "HA01",
+  "namaPelanggan": "John Doe",
+  "nomorTelepon": "08123456789",
+  "email": "john@example.com",
+  "password": "password123"
+}
+
+
+###
+POST http://localhost:5000/loginPelanggan
+Content-Type: application/json
+
+{
+  "email": "john@example.com",
+  "password": "password123"
+}
+
+###
+GET  http://localhost:5000/AllTypeKamar
+
+###
+PUT http://localhost:5000/updateTypeKamar/TK002
+Content-Type: application/json
+
+{
+  "namaTypeKamar": "Suite1 Room",
+  "imageTypeKamar": "TWIN.jpg",
+  "fasilitasKamar": "AC, TV, Wi-Fi, Mini Bar, Bathtub"
+}
+
+
+###
+DELETE  http://localhost:5000/deleteTypeKamar/TK002
+Content-Type: application/json
+
+{
+  "namaTypeKamar": "Suite1 Room",
+  "imageTypeKamar": "TWIN.jpg",
+  "fasilitasKamar": "AC, TV, Wi-Fi, Mini Bar, Bathtub"
+}
+
+###
+POST http://localhost:5000/addTypeKamar
+Content-Type: application/json
+
+{
+  "idTypeKamar": "TK004",
+  "namaTypeKamar": "STANDAR Room",
+  "imageTypeKamar": "SSS.jpg",
+  "fasilitasKamar": "AC, TV, Wi-Fi, Mini Bar, Bathtub"
+}
+
+###
+POST http://localhost:5000/addKamar
+Content-Type: application/json
+
+{
+  "idKamar": "KM001",
+  "idTypeKamar": "TK002",
+  "nomorKamar": "101",
+  "statusKetersediaan": "tersedia"
+}
+
+###
+PUT  http://localhost:5000/updateKamar/K002
+Content-Type: application/json
+
+  {
+    "idTypeKamar": "TK002",
+    "kapasitasKamar": 5,
+    "nomorKamar": 21,
+    "jumlahKamarTersedia": 1,
+    "tanggalTersedia": "2025-03-20T00:00:00.000Z",
+    "statusKamar": "Cleaned"
+  }
+###
+###
+POST http://localhost:5000/addKamar
+Content-Type: application/json
+
+  {
+    "idKamar": "K007",
+    "idTypeKamar": "TK002",
+    "kapasitasKamar": 2,
+    "nomorKamar": 131,
+    "jumlahKamarTersedia": 1,
+    "tanggalTersedia": "2025-03-20T00:00:00.000Z",
+    "statusKamar": "Cleaned"
+  }
+###
+POST http://localhost:5000/addPesananWisata
+Content-Type: application/json
+
+  {
+  "idPesananWisata": "PW001",
+  "idPelanggan": "PLG001",
+  "idPetugas": "PT02",
+  "tanggalPesan": "2025-02-18",
+  "tanggalKunjungan": "2025-02-20",
+  "jamMulaiKunjungan": "08:00:00",
+  "jamSelesaiKunjungan": "10:00:00",
+  "totalTiketKeseluruhan": 5,
+  "totalBayar": 500000,
+  "jenisPesanan": "reservasi",
+  "detailPesanan": [
+    {
+      "idDetailPesanan": "DPW001",
+      "idWisata": "W002",
+      "hargaPertiket": 100000,
+      "jumlahTiket": 2,
+      "subtotalBayar": 200000
+    }
+  ]
+}
+
+###
+DELETE  http://localhost:5000/deletePesananWisata/PW001
+
+###
+PUT  http://localhost:5000/update/pesananWisata/PW001
+Content-Type: application/json
+
+ {
+  "idPesananWisata": "PW001",
+  "idPelanggan": "PLG001",
+  "idPetugas": "PT02",
+  "tanggalPesan": "2025-02-18",
+  "tanggalKunjungan": "2025-02-20",
+  "jamMulaiKunjungan": "08:00:00",
+  "jamSelesaiKunjungan": "11:00:00",
+  "totalTiketKeseluruhan": 5,
+  "totalBayar": 500000,
+  "jenisPesanan": "reservasi",
+  "detailPesanan": [
+    {
+      "idDetailPesanan": "DPW001", 
+      "idWisata": "W002",
+      "hargaPertiket": 100000,
+      "jumlahTiket": 2,
+      "subtotalBayar": 200000
+    }
+  ]
+}
+
+
+###
+GET  http://localhost:5000/pesananWisata/PW001
+
+
+###
+DELETE  http://localhost:5000/deletebooking/BKG001
+###
+POST http://localhost:5000/addbooking
+Content-Type: application/json
+
+{
+    "idPelanggan": "PLG001",
+    "idPetugas": "PT03",
+    "tanggalBooking": "2024-04-15 12:00:00",
+    "tanggalCheckin": "2024-04-16 14:00:00",
+    "tanggalCheckout": "2024-04-17 12:00:00",
+    "jumlahTamu": 3,
+    "jumlahPesanKamar": 1,
+    "asalBooking": "Web",
+    "totalBayar": 103000,
+    "detailBookings": [
+      {
+        "idTypeKamar": "TK002",
+        "jumlahPesanKamar": 1,
+        "hargaPerUnitKamar": 103000
+      }
+  ]
+}
+
+###
+GET  http://localhost:5000/pesananWisata/:id
+
+###
+POST http://localhost:5000/addPesananResto
+Content-Type: application/json
+
+ {
+   "idPesananResto": "PR002",
+   "idPelanggan": "PLG001",
+   "idPetugas": "PT01",
+   "idMeja": "MJ002",
+   "jenisPesanan": "dine in",
+   "tanggalKehadiran": "2025-02-20T12:00:00.000Z",
+   "jumlahPesan": 3,
+   "totalBayar": 75000.00,
+   "detailPesanan": [
+     {
+       "idDetailPesanan": "DP001",
+       "idMenu": "MN001",
+       "hargaPermenu": 25000.00,
+       "jumlahItemPesan": 3,
+       "subtotalBayar": 75000.00,
+       "statusMakanan": "menunggu",
+       "catatanPesanan": "Tanpa cabai"
+     }
+   ]
+ }
+
+
+###
+POST http://localhost:5000/hotel/proses/checkin
+Content-Type: application/json
+
+{
+  "idBooking": "PLGHL-20250605141805",
+  "roomAllocations": [
+    {
+      "idKamar": "K002"
+    },
+  ]
+}
+
+
+###
+GET  http://localhost:5000/allPesananResto
+
+
+###
+GET  http://localhost:5000/pesananResto/PR002
+
+###
+GET http://localhost:5000/notifikasi-booking
+
+
+###
+DELETE http://localhost:5000/deleteResto/PR002
+
+
+###
+PUT  http://localhost:5000/updatePesananResto/PR002
+Content-Type: application/json
+
+ {
+   "idPesananResto": "PR002",
+   "idPelanggan": "PLG001",
+   "idPetugas": "PT01",
+   "idMeja": "MJ002",
+   "jenisPesanan": "dine in",
+   "tanggalKehadiran": "2025-02-20T12:00:00.000Z",
+   "jumlahPesan": 3,
+   "totalBayar": 75000.00,
+   "detailPesanan": [
+     {
+       "idDetailPesanan": "DP001",
+       "idMenu": "MN001",
+       "hargaPermenu": 25000.00,
+       "jumlahItemPesan": 3,
+       "subtotalBayar": 75000.00,
+       "statusMakanan": "menunggu",
+       "catatanPesanan": "pedes bangt"
+     }
+   ]
+ }
+
+###
+POST http://localhost:5000/pembayaranPesanan
+Content-Type: application/json
+
+{
+  "idPesananResto": "PR002",
+  "jenisTransaksi": "resto",
+  "tanggalPembayaran": "2025-02-22",
+  "jenisPembayaran": "DP",
+  "metodePembayaran": "QRIS",
+  "nominalBayar": 75000.00
+}
+
+
+###
+POST http://localhost:5000/pembayaranPesanan
+Content-Type: application/json
+
+{
+    "idBooking": "BKG009",
+    "jenisTransaksi": "Hotel",
+    "tanggalPembayaran": "2025-05-05",
+    "jenisPembayaran": "penuh",
+    "metodePembayaran": "Cash",
+    "nominalBayar": 103000
+  }
+
